@@ -4,3 +4,51 @@
    --light-bg: #f4f6f8;
    --text-color: #222222;
 }
+
+body {
+   margin: 0;
+   font-family: Arial, Helvetica, sans-serif;
+   color: var(--text-color);
+   background-color: var(--light-bg);
+   line-height: 1.6;
+}
+
+header {
+   background-color: var(--main-color);
+   color: white;
+   padding: 20px;
+   text-align: center;
+}
+
+header h1 {
+   margin: 0 0 10px;
+}
+
+nav {
+   display: flex;
+   justify-content: center;
+   flex-wrap: wrap;
+   gap: 15px;
+}
+
+nav a {
+   color: white;
+   text-decoration: none;
+   padding: 8px 14px;
+   border-radius: 5px;
+}
+
+nav a:hover,
+nav a:focus {
+   background-color: var(--accent-color);
+}
+
+
+
+
+
+
+
+
+
+
