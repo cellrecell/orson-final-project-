@@ -143,5 +143,34 @@ footer a {
    margin-bottom: 20px;
 }
 
+.error-box[hidden] {
+   display: none;
+}
+
+.invalid {
+   border: 2px solid #c0392b;
+   background-color: #fdecea;
+}
+
+img {
+   max-width: 100%;
+   height: auto;
+}
+
+.profile {
+   float: right;
+   width: 220px;
+   margin: 0 0 15px 20px;
+   border-radius: 8px;
+   border: 4px solid var(--accent-color);
+}
+
+
+
+
+
+
+
+
 
 
