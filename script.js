@@ -15,7 +15,36 @@ function validateForm(event) {
    let password = form.password.value;
    let confirmPassword = form.confirmPassword.value;
 
-   // Clear old error highlights
    for (let field of form.elements) {
       field.classList.remove("invalid");
    }
+
+if (fullName.length < 5 || fullName.length > 50) {
+      errors.push("Full name must be between 5 and 50 characters.");
+      form.fullName.classList.add("invalid");
+   }
+
+   let domain = email.split("@")[1];
+   if (email.split("@").length !== 2 || !allowedDomains.includes(domain)) {
+      errors.push("Email must end in @students.ccsnh.edu, @ccsnh.edu, or @gmail.com.");
+      form.email.classList.add("invalid");
+   }
+
+   if (!phonePattern.test(phone)) {
+      errors.push("Telephone number must be in the format (###) ###-####.");
+      form.phone.classList.add("invalid");
+   }
+
+   if (birthday === "") {
+      errors.push("Please enter your birthday.");
+      form.birthday.classList.add("invalid");
+   }
+
+
+
+
+
+
+
+
+
