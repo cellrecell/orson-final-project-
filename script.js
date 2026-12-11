@@ -39,7 +39,34 @@ if (fullName.length < 5 || fullName.length > 50) {
       errors.push("Please enter your birthday.");
       form.birthday.classList.add("invalid");
    }
+   if (message === "") {
+      errors.push("Please enter a comment or question.");
+      form.message.classList.add("invalid");
+   }
 
+   if (password === "" || confirmPassword === "") {
+      errors.push("Please enter your password in both password fields.");
+      form.password.classList.add("invalid");
+      form.confirmPassword.classList.add("invalid");
+   }
+   else if (password !== confirmPassword) {
+      errors.push("Passwords do not match.");
+      form.password.classList.add("invalid");
+      form.confirmPassword.classList.add("invalid");
+   }
+
+   if (errors.length > 0) {
+      event.preventDefault();
+      errorBox.innerHTML = "<p>Please fix the following:</p><ul><li>" + errors.join("</li><li>") + "</li></ul>";
+      errorBox.hidden = false;
+      errorBox.scrollIntoView();
+   }
+   else {
+      errorBox.hidden = true;
+   }
+}
+
+form.addEventListener("submit", validateForm);
 
 
 
