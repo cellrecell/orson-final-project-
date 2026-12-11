@@ -166,7 +166,25 @@ img {
 }
 
 
+.project-img {
+   display: block;
+   border-radius: 8px;
+   margin-bottom: 10px;
+}
 
+section::after {
+   content: "";
+   display: block;
+   clear: both;
+}
+
+@media (max-width: 600px) {
+   .profile {
+      float: none;
+      display: block;
+      margin: 0 auto 15px;
+   }
+}
 
 
 
