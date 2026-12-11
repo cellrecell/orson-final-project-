@@ -18,29 +18,54 @@
       </nav>
    </header>
 
-    <main>
-       <p>Want to get in touch? Send me a message below.</p>
-            <form action="https://wp.zybooks.com/form-viewer.php" method="POST">
-               <p>
-                  <label for="name">Name:</label>
-                  <input type="text" id="name" name="name" required>
-               </p>
-               <p>
-                  <label for="email">Email:</label>
-                  <input type="email" id="email" name="email" required>
-               </p>
-               <p>
-                  <label for="message">Message:</label>
-                  <textarea id="message" name="message" rows="5" cols="40"></textarea>
-               </p>
-               <p>
-                  <button type="submit">Send</button>
-               </p>
-            </form>
-    <main>
-       
+     <main>
+      <section>
+         <h2>Get in Touch</h2>
+         <p>Fill out the form below, or email me at <a href="mailto:28woodo@gmail.com">28woodo@gmail.com</a>. All fields are required.</p>
+
+         <div id="form-errors" class="error-box" role="alert" hidden></div>
+
+         <form id="contact-form" action="https://wp.zybooks.com/form-viewer.php" method="POST" novalidate>
+            <p>
+               <label for="fullName">Full name</label>
+               <input type="text" id="fullName" name="fullName" minlength="5" maxlength="50" required>
+            </p>
+            <p>
+               <label for="email">Email address</label>
+               <input type="email" id="email" name="email" required
+                  pattern="[^@\s]+@(students\.ccsnh\.edu|ccsnh\.edu|gmail\.com)"
+                  placeholder="name@gmail.com">
+            </p>
+            <p>
+               <label for="phone">Telephone number</label>
+               <input type="tel" id="phone" name="phone" required
+                  pattern="\(\d{3}\) \d{3}-\d{4}" placeholder="(603) 123-4567">
+            </p>
+            <p>
+               <label for="birthday">Birthday</label>
+               <input type="date" id="birthday" name="birthday" required>
+            </p>
+            <p>
+               <label for="message">Comment or question</label>
+               <textarea id="message" name="message" rows="5" cols="40" required></textarea>
+            </p>
+            <p>
+               <label for="password">Password</label>
+               <input type="password" id="password" name="password" required>
+            </p>
+            <p>
+               <label for="confirmPassword">Confirm password</label>
+               <input type="password" id="confirmPassword" name="confirmPassword" required>
+            </p>
+            <p>
+               <button type="submit">Send</button>
+            </p>
+         </form>
+      </section>
+   </main>
+
    <footer>
-        <p>&copy; 2026 Orson Woodall</p>
-   <footer>
+      <p>&copy; 2026 Orson Woodall | <a href="mailto:28woodo@gmail.com">28woodo@gmail.com</a></p>
+   </footer>
 </body>
 </html>
